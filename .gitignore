@@ -16,3 +16,7 @@ _site/
 # counterproductive to check this file into the repository.
 # Details at https://github.com/github/pages-gem/issues/768
 Gemfile.lock
+
+# Lead exports from localprospects_ghana.py -- contact data, keep it out of git
+localprospects_out/
+__pycache__/
